@@ -125,6 +125,7 @@
   <ItemGroup>
     <ClCompile Include="logic.cpp" />
     <ClCompile Include="main02.cpp" />
+    <ClCompile Include="main03.cpp" />
     <ClCompile Include="util.cpp" />
     <ClCompile Include="MAIN.cpp" />
   </ItemGroup>
