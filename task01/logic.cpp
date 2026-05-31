@@ -47,4 +47,38 @@ int sum_diagonale_elements(int matrix[N_SIZE][M_SIZE], int n, int m) {
 
 	return total_sum;
 }
+int sum_under_diagonale_elements(int matrix[N_SIZE][M_SIZE], int n, int m) {
+	if (n <= 0 || m <= 0 || n != m) {
+		return 0;
+	}
+
+	int sum = 0;
+
+	for (int i = 0; i < n; i++) {
+		for (int j = 0; j < n; j++) {
+			if (i > j) {
+				sum += matrix[i][j];
+			}
+		}
+	}
+
+	return sum;
+}
+int sum_over_diagonale_elements(int matrix[N_SIZE][M_SIZE], int n, int m) {
+	if (n <= 0 || m <= 0 || n != m) {
+		return 0;
+	}
+
+	int sum = 0;
+
+	for (int i = 0; i < n; i++) {
+		for (int j = 0; j < n; j++) {
+			if (i + j < n - 1) {
+				sum += matrix[i][j];
+			}
+		}
+	}
+
+	return sum;
+}
 
