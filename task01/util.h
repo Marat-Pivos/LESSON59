@@ -7,5 +7,5 @@
 using namespace std;
 
 void print(string text);
-void init(int matrix[n_size][M_SIZE], int n, int m);
-string convert(int matrix[n_size][M_SIZE], int n, int m);
+void init(int matrix[N_SIZE][M_SIZE], int n, int m, int a, int b);
+string convert(int matrix[N_SIZE][M_SIZE], int n, int m);
